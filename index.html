@@ -23,6 +23,7 @@
  "@graph":[
   {"@type":"Person","@id":"https://mjcreativellc.com/#marko","name":"Marko Josipovic","jobTitle":"Content operator","url":"https://mjcreativellc.com/","image":"https://mjcreativellc.com/media/hero-1.jpg","worksFor":{"@id":"https://mjcreativellc.com/#org"},"homeLocation":{"@type":"Place","name":"Belgrade, Serbia"},"sameAs":["https://www.linkedin.com/in/markojoseph"]},
   {"@type":"ProfessionalService","@id":"https://mjcreativellc.com/#org","name":"MJ Creative LLC","alternateName":"MJ Creative","url":"https://mjcreativellc.com/","logo":"https://mjcreativellc.com/media/hero-1.jpg","image":"https://mjcreativellc.com/media/hero-1.jpg","email":"contact@mjcreativellc.com","founder":{"@id":"https://mjcreativellc.com/#marko"},"foundingDate":"2024-04","description":"Content systems for founders. One hour of recording a month becomes a month of content on five platforms.","areaServed":"Worldwide","sameAs":[]},
+  {"@type":"SoftwareApplication","@id":"https://tidehatch.com/#app","name":"Tidehatch","url":"https://tidehatch.com/","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Short-form content research and scripting platform developed and operated by MJ Creative LLC.","publisher":{"@id":"https://mjcreativellc.com/#org"},"creator":{"@id":"https://mjcreativellc.com/#org"},"sameAs":["https://www.instagram.com/tidehatch.app/","https://www.youtube.com/@tidehatch"]},
   {"@type":"WebSite","@id":"https://mjcreativellc.com/#site","url":"https://mjcreativellc.com/","name":"Marko Josipovic","publisher":{"@id":"https://mjcreativellc.com/#org"}}
  ]
 }
@@ -120,6 +121,11 @@ h2{font-size:clamp(28px,3.6vw,40px);letter-spacing:-.03em;line-height:1.1;font-w
 .about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}
 .about .slides{border-radius:20px}
 .about p{font-size:17px;margin-bottom:16px;color:#2b2b2a}
+.about .software{margin-top:28px;padding:20px 22px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.about .software h3{font-size:18px;margin-bottom:8px}
+.about .software p{font-size:15.5px;margin-bottom:10px}
+.about .software p:last-child{margin-bottom:0}
+.about .software a{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
 .paths{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
 .path{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px;display:flex;flex-direction:column}
 .path.main{background:var(--ink);color:#fff;border-color:var(--ink)}
@@ -306,6 +312,11 @@ footer .social{display:flex;gap:16px}
   <p>I'm a content operator based in Belgrade, Serbia. I take the expertise founders already have and turn it into content people find, watch and&nbsp;trust.</p>
   <p>I do the work myself, from the first idea to the posted video. So you get one person who knows your content inside out, and nobody you have to&nbsp;manage.</p>
   <p>In two years, nobody who started working with me has&nbsp;left.</p>
+  <div class="software" id="tidehatch">
+   <h3>Our software: Tidehatch</h3>
+   <p>Tidehatch is a short-form content research and scripting platform developed and operated by MJ Creative LLC. It helps creators, founders and content teams find outlier videos, understand what works in their niche and write original scripts.</p>
+   <p>Official product website: <a href="https://tidehatch.com/">tidehatch.com</a><br>Official Instagram: <a href="https://www.instagram.com/tidehatch.app/" target="_blank" rel="noopener">@tidehatch.app</a><br>Official YouTube: <a href="https://www.youtube.com/@tidehatch" target="_blank" rel="noopener">@tidehatch</a></p>
+  </div>
  </div>
 </div></section>
 
@@ -332,7 +343,7 @@ footer .social{display:flex;gap:16px}
 
 <footer><div class="wrap">
  <span>© 2026 MJ Creative LLC</span>
- <span class="social"><a href="https://www.linkedin.com/in/markojoseph" target="_blank" rel="noopener">LinkedIn</a></span>
+ <span class="social"><a href="https://www.linkedin.com/in/markojoseph" target="_blank" rel="noopener">LinkedIn</a><a href="https://tidehatch.com/">Tidehatch, our software</a></span>
  <a href="mailto:contact@mjcreativellc.com">contact@mjcreativellc.com</a>
 </div></footer>
 
